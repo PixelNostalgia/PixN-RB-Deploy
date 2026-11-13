@@ -1,52 +1,39 @@
-#                      Team Pixel Nostalgia
-#               Deployment and Configuration Wizard
+#                                 Team Pixel Nostalgia
+#                        Deployment and Update Service for RetroBat
 
-The script, often referred to as the "Pixelfication Script" will turn a
-regular install of RetroBat into the RGS build. This means you will be
-able to install our build on pretty much any size storage and no longer
-need to download a large base image. Once you have the barebones build
-installed, you can then browse our ROMpacks and download the ones you want.
+We have now merged our deployment script (often referred to as the "Pixelfication Script")
+with our PixN Update Service Script, so a single script can be used to turn a regular install
+of RetroBat into the RGS build and then keep it updated. This means you can install our build
+on pretty much any size storage and no longer need to download a large base image. Once you
+have the barebones build installed, you can then browse our ROMpacks and download the ones you want.
 
-Note:
-The script is designed to only be used with these specific versions of RetroBat:
-
-v7.5.0.0    -    v8.1.2
-
-The RetroBat website only provides the latest version available. If you need one of the versions above, take a look here:
-https://retrosrv.ddns.net:3670/share/4idj-t93
-
-or
-
-https://github.com/RetroBat-Official/retrobat/releases/tag/7.5
-
-https://github.com/RetroBat-Official/retrobat/releases/tag/8.1.2
+This change also means you can run the script on any version of RetroBat, from v6.x upto the latest
+version, so you no longer need to match the script version to the RetroBat version, or wait for an
+updated deployment script when a new version of RetroBat is released.
 
 Steps:
 
-1. Download the version of the deploy script that matches your version of RetroBat
-   (For RetroBat v8.1.2 grab PixN-RB-v8.1.2-Deploy.v1.xx.cmd)
+1. Download and install the latest version of RetroBat.
 
-2. Exclude the RetroBat folder from your Anti-Virus software (Windows Defender etc)
+2. Download the current version of the script (PixN-RB-Update-Service.cmd).
 
-3. Place the deploy script file in the root of the RetroBat folder.
+3. Exclude the RetroBat folder from your Anti-Virus software (Windows Defender etc)
 
-4. Double-click the deploy script to run it.
+4. Place our script (PixN-RB-Update-Service.cmd) in \RetoBat\emulators\pixn
+   (you will need to create the "pixn" folder).
 
-5. Wait.......make a drink etc...
+5. Double-click the script to run it.
 
-6. When the script has finished, check the "- PixN_ReadMe.txt" in the root of the RetroBat folder.
+6. Wait.......make a drink etc...
 
-7. Download any additional ROMpacks you want: https://pixelnostalgia.github.io/
+7. When the script has finished, check the "- PixN_ReadMe.txt" in the root of the RetroBat folder.
 
-8. Launch RetroBat and run the 'PixN Update Service' from the RetroBat item on the wheel.
+8. Download any additional ROMpacks you want: https://pixelnostalgia.github.io/
+
+9. Launch RetroBat and run the 'PixN Update Service' from the RetroBat item on the wheel.
    (Just to check you have all the latest updates. fixes etc)
 
-9. Enjoy!
-
-
-If running RetroBat v7.5.0.0 use: PixN-RB-v7.5.0.0-Deploy.v1.xx.cmd
-
-If running RetroBat v8.1.2 use: PixN-RB-v8.1.2-Deploy.v1.xx.cmd
+10. Enjoy!
 
                              ___
                            ,"---".
