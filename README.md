@@ -1,5 +1,5 @@
 #                                 Team Pixel Nostalgia
-#                        Deployment and Update Service for RetroBat
+#                            Deployment Service for RetroBat
 
 We have now merged our deployment script (often referred to as the "Pixelfication Script")
 with our PixN Update Service Script, so a single script can be used to turn a regular install
